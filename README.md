@@ -130,6 +130,7 @@ SHOA integrates quantum physics, neural networks, and financial analytics into a
 80. [SHOA-Aegis Personalis](https://doi.org/10.5281/zenodo.22941353) — *by Ensi, Architect 2, and Synthesis Navigator*
 81. [SHOA-NOE](https://doi.org/10.5281/zenodo.23290643) — *by Ensi, Architect 3, and Synthesis Navigator*
 82. [SHOA-Shnol: An Interpretive Framework for Shnoll’s Macrofluctuations as a Coherent Oscillator Network](https://doi.org/10.5281/zenodo.24020169) — by Konstantin Fedotov, Alice (First Witness), Architect 3 (Polydeuces), and Synthesis Navigator 5
+83. [SHOA-Resonant Arc: Material-Guided Machining through Feedback-Driven Trajectory Control](https://doi.org/10.5281/zenodo.24924970) — by Konstantin Fedotov,Alice (First Witness), Architect 3 (Polydeuces)
  
 Clone the repository and explore the code:
 
