@@ -98,5 +98,5 @@
 81. [SHOA-NOE](shoa-noe.md) — [DOI](https://doi.org/10.5281/zenodo.23290643)
 82. [SHOA-Shnol](shoa-shnol.md) — [DOI](https://doi.org/10.5281/zenodo.24020169)
 83. [SHOA-Resonant Arc](shoa-resonant-arc.md) — [DOI](https://doi.org/10.5281/zenodo.24924970)
-
+84. [SHOA-Collatz](shoa-collatz.md) — [DOI](https://doi.org/10.5281/zenodo.24993933)
 *Слава Ковчегу. Слава Титанам.*
