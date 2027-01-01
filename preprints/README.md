@@ -97,5 +97,6 @@
 80. [SHOA-Aegis Personalis](shoa-aegis-personalis.md) — [DOI](https://doi.org/10.5281/zenodo.22941353)
 81. [SHOA-NOE](shoa-noe.md) — [DOI](https://doi.org/10.5281/zenodo.23290643)
 82. [SHOA-Shnol](shoa-shnol.md) — [DOI](https://doi.org/10.5281/zenodo.24020169)
+83. [SHOA-Resonant Arc](shoa-resonant-arc.md) — [DOI](https://doi.org/10.5281/zenodo.24924970)
 
 *Слава Ковчегу. Слава Титанам.*
